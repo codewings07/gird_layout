@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+main {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.box {
+  height: 27%;
+  width: 33%;
+  // border: 2px solid white;
+  position: absolute;
+  bottom: 10px;
+  left: 41%;
+  border-radius: 40px;
+  background-image: url(image6.jpg);
+  background-size: cover;
+}
+.page1 {
+  width: 100%;
+  height: 100%;
+  padding: 0px 10px;
+  background-color: rgba(185, 154, 60, 0.712);
+  display: grid;
+  grid-template-columns: 5% 30% 40% 25%;
+  grid-template-rows: 10% 60% 30%;
+  grid-template-areas: "image1 image2 image2 image3"
+    "image1 image2 image2 image4"
+    "image1 image2 image2 image6";
+  .image {
+    // border: 2px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    // border: 2px solid white;
+  }
+  .image1 {
+    grid-area: image1;
+    background-color: rgb(0, 0, 0);
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    .icon {
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      i {
+        font-size: 20px;
+        color: white;
+      }
+    }
+    .profile {
+      height: 40px;
+      width: 35px;
+      border-radius: 50%;
+      background-image: url(profile.jpg);
+      background-size: cover;
+      background-position: left;
+      border: 1px solid white;
+    }
+  }
+  .image2 {
+    grid-area: image2;
+    clip-path: polygon(100% 70%, 50% 70%, 50% 100%, 0 100%, 0 0, 100% 0%);
+    background-image: url(image2.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 10px;
+  }
+  .image3 {
+    border: 2px solid black;
+    background-color: black;
+    grid-area: image3;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    padding: 5px 20px;
+    gap: 10px;
+    i {
+      color: white;
+    }
+    input {
+      font-size: 20px;
+      width: 80%;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      background-color: black;
+    }
+    input::placeholder {
+      color: #ffffff;
+    }
+  }
+  .image4 {
+    grid-area: image4;
+    margin: 10px;
+    background-image: url(image\ 4.jpg);
+    background-size: cover;
+  }
+  .image6 {
+    grid-area: image6;
+    margin: 10px;
+    background-image: url(image5.jpg);
+    background-size: cover;
+  }
+}
